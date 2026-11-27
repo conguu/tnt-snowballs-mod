@@ -1,0 +1,21 @@
+{
+	"format_version": "1.21.3",
+	"minecraft:item": {
+		"description": {
+			"identifier": "tnt_snowballs:tnt_snowball"
+		},
+		"components": {
+			"minecraft:display_name": {
+				"value": "TNT Snowball"
+			},
+			"minecraft:icon": "tnt_snowballs:tnt_snowball",
+			"minecraft:max_stack_size": 16,
+			"minecraft:throwable": {
+				"do_swing_animation": true
+			},
+			"minecraft:projectile": {
+				"projectile_entity": "tnt_snowballs:tnt_snowball_projectile"
+			}
+		}
+	}
+}

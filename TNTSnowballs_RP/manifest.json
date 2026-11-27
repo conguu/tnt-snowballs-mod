@@ -1,0 +1,23 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "TNT Snowballs",
+		"description": "Boom boom snowballs resource pack",
+		"uuid": "b812e4f6-5a91-4d37-9c28-6e2f0a731bd5",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 26, 0]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "c923f5a7-6b02-4e48-8d39-7f3a1b842ce6",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "fc2a322f-5db9-4fe7-a891-42fc813ba5fd",
+			"version": [1, 0, 0]
+		}
+	]
+}
