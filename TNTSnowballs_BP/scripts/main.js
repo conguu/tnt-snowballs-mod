@@ -3,9 +3,10 @@ import { world, system } from '@minecraft/server';
 const PROJECTILE_ID = 'tnt_snowballs:tnt_snowball_projectile';
 const activeProjectiles = new Map();
 
-const SPACING = 2;
-const POWER = 10;
-const FUSE_TICKS = 30;
+const SPACING = 1.5;
+const POWER = 6;
+const FIRE = FALSE;
+const FUSE_TICKS = 40;
 
 world.afterEvents.entitySpawn.subscribe((event) => {
 	const entity = event.entity;
@@ -35,7 +36,7 @@ world.afterEvents.entitySpawn.subscribe((event) => {
 
 		dimension.createExplosion(location, POWER, {
 			breaksBlocks: true,
-			causesFire: false,
+			causesFire: FIRE,
 		});
 	}, FUSE_TICKS);
 });
@@ -80,7 +81,7 @@ system.runInterval(() => {
 
 					dimension.createExplosion(location, POWER, {
 						breaksBlocks: true,
-						causesFire: false,
+						causesFire: FIRE,
 					});
 				}, FUSE_TICKS);
 			}
