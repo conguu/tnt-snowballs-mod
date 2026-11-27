@@ -2,7 +2,7 @@
 	"resource_pack_name": "TNT Snowballs",
 	"texture_data": {
 		"tnt_snowballs:tnt_snowball": {
-			"textures": "textures/items/snowball"
+			"textures": "textures/items/tnt_snowball"
 		}
 	}
 }
